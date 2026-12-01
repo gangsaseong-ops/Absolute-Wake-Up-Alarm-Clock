@@ -10,6 +10,8 @@ const PRODUCTION_MAP_EMBED_URL =
 const PRODUCTION_MAP_DIRECTIONS_URL =
   'https://www.google.com/maps/place/%EB%B0%98%EC%9B%94%EA%B5%AD%EA%B0%80%EC%82%B0%EC%97%85%EB%8B%A8%EC%A7%80/data=!4m4!3m3!1s0x357b71de217f5f4b:0x4e3b5d5a8bef7aa6!16s%2Fg%2F1hb_ddy9j!20s8Q988Q8H%2B464?authuser=2&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D';
 
+const SHARE_URL = 'https://gangsaseong-ops.github.io/Absolute-Wake-Up-Alarm-Clock/';
+
 interface FooterProps {
   onOpenOrder: () => void;
   onShowToast: (msg: string) => void;
@@ -22,8 +24,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenOrder, onShowToast }) => {
 
   const handleCopyLink = () => {
     soundEffects.playPop();
-    const url = window.location.href;
-    navigator.clipboard.writeText(url).then(() => {
+    navigator.clipboard.writeText(SHARE_URL).then(() => {
       setCopied(true);
       onShowToast('웹페이지 링크가 클립보드에 복사되었습니다! 친구들에게 공유해보세요.');
       setTimeout(() => setCopied(false), 2500);
