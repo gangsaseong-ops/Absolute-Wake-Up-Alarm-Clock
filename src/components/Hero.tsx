@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowDown, BellRing, Sparkles, CheckCircle2 } from 'lucide-react';
+import heroWakeupImage from '../assets/images/hero_morning_wakeup_struggle_1793685597394.jpg';
 
 interface HeroProps {
   onExploreClick: () => void;
@@ -113,7 +114,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick, onQuizClick }) => {
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-2xl overflow-hidden border border-neutral-800 shadow-2xl bg-neutral-900 group">
               <img
-                src="/src/assets/images/hero_morning_wakeup_struggle_1793685597394.jpg"
+                src={heroWakeupImage}
                 alt="출퇴근길 지하철과 침대 속 아침 기상의 극적인 대비"
                 className="w-full h-80 sm:h-96 lg:h-[420px] object-cover group-hover:scale-102 transition-transform duration-500"
                 referrerPolicy="no-referrer"

@@ -1,4 +1,6 @@
 import { DumbbellOption, ProductDetail, QuizQuestion } from '../types';
+import dumbbellImage from '../assets/images/alarm_dumbbell_fitness_1793685598676.jpg';
+import carpetImage from '../assets/images/alarm_carpet_mat_1793685598053.jpg';
 
 export const DUMBBELL_OPTIONS: DumbbellOption[] = [
   { id: '1kg', name: '1kg (기본형)', weight: '1kg', price: 10000, description: '가벼운 모닝 스트레칭 & 여성·입문자 추천' },
@@ -27,7 +29,7 @@ export const PRODUCTS: ProductDetail[] = [
     badge: '대중교통 필수템',
     rating: 4.9,
     reviewCount: 1420,
-    image: '/assets/aistudio/image_ea6d55b3.png',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/image_ea6d55b3.png`,
     imageAlt: '지하철에서 한 손에 쥐고 사용하는 스텔스 강력 진동 알람시계 탑제 보조배터리',
     highlightSpecs: ['20,000mAh 대용량', '초강력 무소음 모터', '주변 민폐 0% 스텔스'],
     specs: [
@@ -70,7 +72,7 @@ export const PRODUCTS: ProductDetail[] = [
     badge: '모닝 루틴 종결자',
     rating: 4.8,
     reviewCount: 980,
-    image: '/src/assets/images/alarm_dumbbell_fitness_1793685598676.jpg',
+    image: dumbbellImage,
     imageAlt: '실리콘 논슬립 그립과 LCD 화면이 있는 피트니스 덤벨 알람시계',
     highlightSpecs: ['정밀 중력 센서 내장', '총 6가지 중량 옵션', '방진 충격흡수 프레임'],
     specs: [
@@ -114,7 +116,7 @@ export const PRODUCTS: ProductDetail[] = [
     badge: '직립 보행 강제템',
     rating: 4.95,
     reviewCount: 2150,
-    image: '/src/assets/images/alarm_carpet_mat_1793685598053.jpg',
+    image: carpetImage,
     imageAlt: '발자국 압력 감지 센서와 부드러운 메모리폼으로 제작된 카펫 알람시계',
     highlightSpecs: ['3초 체중 압력 감지', '150kg 하중 내구성', '초극세사 벨벳 메모리폼'],
     specs: [
